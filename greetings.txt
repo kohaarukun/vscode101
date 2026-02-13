@@ -1,0 +1,5 @@
+hello, VS Code
+
+
+command palette is crtl+shift+palette
+and to open the terminal its crtl+`
